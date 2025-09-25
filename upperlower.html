@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TremboLab - Upper Lower</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    />
+    <link rel="stylesheet" href="css/upperlower.css" />
+  </head>
+  <body>
+    <header>
+      <h1>TremboLab</h1>
+      <nav class="desktop-nav">
+        <a href="index.html">Home</a>
+          <a href="treinos.html">Treino</a>
+          <a href="nutricao.html">Nutrição</a>
+          <a href="pesquisa.html">Pesquisa</a>
+          <a href="https://wa.me/+5579988550975" target="_blank">Contato</a>
+      </nav>
+    </header>
+
+    <div class="body-container">
+      <section class="hero">
+        <h2>Upper Lower</h2>
+        <p>
+          Estruturado para otimizar força e hipertrofia. Indicado para
+          praticantes intermediários que desejam equilíbrio entre volume e
+          recuperação.
+        </p>
+      </section>
+
+      <section class="training_sheet">
+        <h3>Ficha de treino</h3>
+
+        
+        <div class="buttons">
+          <button onclick="showTreino('upper1')">Upper I</button>
+          <button onclick="showTreino('lower1')">Lower I</button>
+          <button onclick="showTreino('upper2')">Upper II</button>
+          <button onclick="showTreino('lower2')">Lower II</button>
+        </div>
+
+        
+        <div class="tables">
+          <table id="upper1" class="treino-table">
+            <thead>
+              <tr>
+                <th>Exercício</th>
+                <th>Séries</th>
+                <th>Repetições</th>
+                <th>Descanso</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Supino inclinado com halteres</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Voador máquina</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Puxada aberta</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Remada neutra unilateral</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Elevação lateral com halteres</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Rosca Scott unilateral</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Tríceps francês</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <table id="lower1" class="treino-table hidden">
+            <thead>
+              <tr>
+                <th>Exercício</th>
+                <th>Séries</th>
+                <th>Repetições</th>
+                <th>Descanso</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Agachamento Smith</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>150s</td>
+              </tr>
+              <tr>
+                <td>Mesa flexora</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Elevação de quadril na máquina</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Cadeira extensora</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Panturrilha no Smith</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <table id="upper2" class="treino-table hidden">
+            <thead>
+              <tr>
+                <th>Exercício</th>
+                <th>Séries</th>
+                <th>Repetições</th>
+                <th>Descanso</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Remada pronada máquina</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Puxada triângulo</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Supino máquina</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Crossover polia alta</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Elevação lateral unilateral polia</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Bayesian curl</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Tríceps pulley</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <table id="lower2" class="treino-table hidden">
+            <thead>
+              <tr>
+                <th>Exercício</th>
+                <th>Séries</th>
+                <th>Repetições</th>
+                <th>Descanso</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Stiff</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Leg press 45</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>150s</td>
+              </tr>
+              <tr>
+                <td>Cadeira adutora</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Cadeira extensora</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+              <tr>
+                <td>Panturrilha sentado na máquina</td>
+                <td>2</td>
+                <td>5–9</td>
+                <td>120s</td>
+              </tr>
+            </tbody>
+          </table>
+          <button class="botao">
+            <a href="assets/ficha-treino.pdf" target="_blank"
+              ><span><i class="ri-file-download-line"></i></span>Baixar PDF
+              Completo
+            </a>
+          </button>
+        </div>
+
+  <h3>Benefícios do Upper Lower</h3>
+  <section class="benefits">
+  <div class="benefits-cards">
+    <div class="card">
+      <span><i class="ri-checkbox-circle-line"></i></span>
+      <p>Maior frequência de estímulo por grupo muscular</p>
+    </div>
+    <div class="card">
+      <span><i class="ri-checkbox-circle-line"></i></span>
+      <p>Equilíbrio entre volume e recuperação</p>
+    </div>
+    <div class="card">
+      <span><i class="ri-checkbox-circle-line"></i></span>
+      <p>Fácil adaptação para diferentes níveis</p>
+    </div>
+  </div>
+</section>
+
+<h3>Evidências Científicas</h3>
+<section class="pesquisas">
+  <div class="pesquisas-conteudo">
+    <div class="pesquisa-bloco">
+      <h4>Schoenfeld et al. (2016)</h4>
+      <p>Estudo investigou a eficácia de diferentes frequências de treinamento e concluiu que a frequência de treino maior pode gerar ganhos superiores de força e hipertrofia muscular.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/26605807/" target="_blank">Ler mais</a>
+    </div>
+
+     <div class="pesquisa-bloco">
+      <h4>Burd et al. (2012)</h4>
+      <p>Demonstrou que maior frequência de treino (2-3 vezes por semana) resulta em maior síntese proteica muscular, mesmo com volume semelhante.</p>
+      <a href="https://pubmed.ncbi.nlm.nih.gov/22461410/" target="_blank">Ler mais</a>
+    </div>
+  </div>
+</section>
+      </div>
+      
+
+
+
+      <footer>
+        <p>© 2025 TremboLab - Todos os direitos reservados</p>
+        <nav>
+          <a
+            href=https://www.instagram.com/unit_br/
+           target="_blank" >Instagram</a
+          >
+          <a href="https://br.linkedin.com/school/unit-br/ " target="_blank"
+            >LinkedIn</a
+          >
+          <a href="https://www.youtube.com/@UnitBr" target="_blank" >YouTube</a>
+        </nav>
+      </footer>
+
+    <script>
+      function showTreino(id) {
+        document.querySelectorAll(".treino-table").forEach((t) => {
+          t.classList.add("hidden");
+        });
+        document.getElementById(id).classList.remove("hidden");
+      }
+    </script>
+  </body>
+</html>

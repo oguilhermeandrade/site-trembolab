@@ -1,0 +1,258 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --primary: #fff;
+  --secondary: #60a5fa;
+  --accent: #f472b6;
+  --bg: #0b0e13;
+  --card-bg: #11151c;
+  --text-color: #9aa4b2;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text-color);
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 1250px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--card-bg);
+  padding: 6px 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  margin-top: 10px;
+  border-radius: 10px;
+  z-index: 1000;
+}
+
+header h1 {
+  margin-left: 20px;
+  color: var(--primary);
+}
+
+nav a {
+  margin-right: 24px;
+  color: var(--secondary);
+  transition: 0.3s;
+}
+
+nav a:hover {
+  text-decoration: underline #fff;
+  color: var(--secondary);
+}
+
+.body-container {
+  padding-top: 100px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.hero h2 {
+  font-size: 60px;
+  margin-bottom: 16px;
+  color: var(--primary);
+}
+
+.hero p {
+  color: var(--text-color);
+  max-width: 800px;
+  margin-top: -20px;
+  font-size: 20px;
+}
+
+.training_sheet {
+  margin-top: 30px;
+}
+
+.training_sheet h3 {
+  font-size: 30px;
+  color: var(--primary);
+}
+
+/* Botões */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  /* flex-wrap: wrap; */
+}
+
+.buttons button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: var(--card-bg);
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  background-color: var(--secondary);
+}
+
+/* Tabelas */
+.tables {
+  overflow-x: auto;
+}
+
+.treino-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  background-color: var(--card-bg);
+  color: var(--primary);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.treino-table th,
+.treino-table td {
+  border: 3px solid var(--bg);
+  padding: 10px;
+  text-align: center;
+}
+
+.treino-table thead {
+  background-color: var(--secondary);
+  color: #fff;
+  position: sticky;
+  top: 0;
+}
+
+.hidden {
+  display: none;
+}
+
+.botao {
+  padding: 12px 18px;
+  /* margin: auto; */
+  font-size: 18px;
+  color: var(--primary);
+  background-color: var(--card-bg);
+  border: none;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  border: 1px solid var(--secondary);
+  border-radius: 12px;
+}
+
+.botao span {
+  color: var(--secondary);
+  font-size: 22px;
+  margin-right: 5px;
+}
+
+h3 {
+  color: var(--primary);
+  font-size: 30px;
+}
+
+.benefits-cards {
+  display: flex;
+  gap: 1rem;
+  /* flex-wrap: wrap; */
+}
+
+.card {
+  background-color: var(--card-bg);
+  padding: 16px 24px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  transition: all 0.3s ease;
+  margin-bottom: 70px;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--secondary);
+}
+
+.card span i {
+  color: var(--secondary);
+  font-size: 1.5rem;
+}
+
+.pesquisas-conteudo {
+  display: flex;
+  gap: 1rem;
+}
+
+.card p {
+  color: var(--primary);
+  margin: 0;
+}
+
+.pesquisa-bloco {
+  background-color: var(--card-bg);
+  padding: 10px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.pesquisa-bloco:hover {
+  border-color: var(--secondary);
+  transform: translateY(-3px);
+}
+
+.pesquisa-bloco h4 {
+  font-size: 20px;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.pesquisa-bloco p {
+  font-size: 18px;
+  color: var(--text-color);
+}
+
+.pesquisa-bloco a {
+  font-size: 16px;
+  color: var(--primary);
+  transition: all 0.3s ease;
+}
+
+.pesquisa-bloco a:hover {
+  text-decoration: underline 2px solid var(--secondary);
+}
+
+footer {
+  text-align: center;
+  color: var(--text-color);
+  font-size: 0.875rem;
+  margin-top: 64px;
+}
+
+footer nav a {
+  margin: 0 12px;
+  color: var(--accent);
+}
+
+footer nav a:hover {
+  color: var(--secondary);
+}
